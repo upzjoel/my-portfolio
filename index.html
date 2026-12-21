@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Light studies | Tidal Paper</title>
+<style>
+:root{--ink:#112f40;--paper:#f0f5f6;--accent:#97431c;--rule:#a5bbc2;scrollbar-color:var(--ink) var(--paper)}
+*{box-sizing:border-box}body{margin:auto;width:min(91%,1320px);background:var(--paper);color:var(--ink);font:1.05rem/1.5 'Trebuchet MS',sans-serif}::selection{background:#ffd68c;color:var(--ink)}
+header,nav,footer,figcaption,.intro,.mark{display:flex;align-items:center;justify-content:space-between;gap:1.2rem}header,footer{padding:1rem 0;border-bottom:1px solid var(--rule)}.mark{gap:.6rem;font-weight:bold;letter-spacing:-.03em;font-size:1.18rem}a,summary{color:inherit;text-underline-offset:.25em;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}a:hover,summary:hover{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.intro{margin:clamp(2rem,5vw,5rem) 0 2rem;align-items:flex-end}h1,h2{margin:0;font:normal clamp(3.1rem,8.3vw,6rem)/1 Georgia,serif;letter-spacing:-.04em;text-wrap:balance}.intro p{max-width:33ch;margin:0 0 .3rem;line-height:1.45}figure{margin:0}figure svg{display:block;width:100%;height:auto}figcaption{padding:.8rem 0 2.6rem;gap:.65rem}figcaption span{font-size:.92rem;color:#415f6c;font-variant-numeric:tabular-nums}h2{font-size:clamp(1.35rem,3vw,2rem);letter-spacing:-.025em}.pair{display:grid;grid-template-columns:1fr 1fr;gap:3vw}details,footer{border-top:1px solid var(--rule);padding:1rem 0}summary{width:100%;justify-content:space-between;font:1.6rem Georgia,serif}summary::-webkit-details-marker{display:none}details[open] path.fold{display:none}details p{max-width:65ch}footer{border-bottom:none;font-size:.92rem}nav{font-size:.95rem}.defs{position:absolute;width:0;height:0;overflow:hidden}
+@media(max-width:740px){.intro{display:block}.intro p{margin:1rem 0 0;max-width:45ch}.pair{display:block}.wide svg{aspect-ratio:1.23;object-fit:cover}figcaption{padding-bottom:2rem}header,nav{gap:.75rem}.mark{font-size:1rem}.mark svg{width:26px}nav{font-size:.875rem}}
+</style>
+</head>
+<body id="top">
+<header><div class="mark"><svg width="36" height="32" viewBox="0 0 36 32" aria-hidden="true"><circle cx="20" cy="12" r="10" fill="#dd582b"/><path d="M0 18q9-6 18 0t18 0M0 25q9-6 18 0t18 0" fill="none" stroke="currentColor" stroke-width="3"/></svg>Tidal Paper</div><nav aria-label="Portfolio"><a href="#series">Prints</a><a href="#notes">Process</a></nav></header>
+<main>
+<div class="intro"><h1>Light studies</h1><p>One stretch of coast, drawn three times. Watch the light move across the water from dawn to dusk.</p></div>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3" stitchTiles="stitch"/></filter>
+<pattern id="paper" width="180" height="180" patternUnits="userSpaceOnUse"><rect width="180" height="180" filter="url(#grain)" opacity=".26"/></pattern>
+<path id="land" d="M0 155Q115 128 208 200T392 249Q465 228 540 269L0 280ZM1200 100Q1090 148 1020 193T865 235L762 270H1200Z"/>
+<path id="cliff" d="M0 206L112 230L173 265L211 267L295 307L352 317L0 330ZM1200 186L1108 205L1057 236L990 248L944 274L871 295L1200 304Z"/>
+<path id="glint" d="M-85 0h161l-96 5zm26 12h150l-125 4zm-72 15h178l-66 5zm77 16h172l-148 5zm-44 18H48l-40 6zm85 17h136l-94 5zm-92 19H75l-140 5zm55 26H98l-108 5zm-38 26H28l-69 6z"/>
+<path id="surf" d="M0 354Q186 337 402 366L110 360ZM1200 322L769 356L1030 347ZM1200 395L707 441L1075 420ZM0 426L472 405L85 449Z"/>
+<path id="birds" d="M0 0q14-4 22 8q7-15 23-17M63-18q10-3 16 4q4-9 14-10" fill="none" stroke="currentColor" stroke-width="3"/>
+</defs></svg>
+<section id="series" aria-label="Coastal print series">
+<figure class="wide"><svg viewBox="0 0 1200 470" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A vermilion sun rises over a blue inlet, with two birds above the left cliff.">
+<rect width="1200" height="470" fill="#ffdb9e"/><circle cx="656" cy="194" r="116" fill="#ef5228"/><path fill="#fff0c4" d="M0 110L386 87L202 114ZM1200 60L810 110L1200 86ZM503 161L727 146L603 163Z"/><use href="#birds" x="388" y="147"/><use href="#land" fill="#657c92"/><path fill="#107586" d="M0 264H1200V470H0Z"/><use href="#cliff" fill="#153c57"/><use href="#surf" fill="#69b9b4"/><use href="#glint" x="656" y="268" fill="#ffe4a5"/><path fill="#102f42" d="M0 321l80 9 73 45 59 8 56 32 133 55H0ZM1200 346l-106 43-61 3-61 34-88 11-76 33h392Z"/><rect width="1200" height="470" fill="url(#paper)"/></svg>
+<figcaption><h2>First crossing</h2><span>06:10 · Dawn</span></figcaption></figure>
+<div class="pair">
+<figure><svg viewBox="210 0 730 470" role="img" aria-label="A white midday sun hangs above turquoise water and a sliver of sail."><rect width="1200" height="470" fill="#8bcfd9"/><circle cx="508" cy="96" r="62" fill="#fff6cd"/><use href="#land" fill="#27749a"/><path fill="#039988" d="M0 264H1200V470H0Z"/><use href="#cliff" fill="#114957"/><use href="#surf" fill="#74d9c2"/><use href="#glint" x="508" y="271" fill="#ddffd6"/><path fill="#fff9db" d="M716 196v121h-69Z M723 243l32 74h-32Z"/><path d="M636 324h128l-17 13h-91Z" fill="#17364d"/><rect width="1200" height="470" fill="url(#paper)"/></svg><figcaption><h2>Slack water</h2><span>12:40 · Noon</span></figcaption></figure>
+<figure><svg viewBox="255 0 730 470" role="img" aria-label="The last orange edge of the sun sinks between two purple headlands."><rect width="1200" height="470" fill="#cb7b87"/><circle cx="735" cy="268" r="82" fill="#ffb957"/><use href="#birds" x="472" y="156"/><use href="#land" fill="#614d76"/><path fill="#383965" d="M0 264H1200V470H0Z"/><use href="#cliff" fill="#272746"/><use href="#surf" fill="#74618b"/><use href="#glint" x="735" y="268" fill="#ff9860"/><rect width="1200" height="470" fill="url(#paper)"/></svg><figcaption><h2>Afterglow</h2><span>18:55 · Dusk</span></figcaption></figure>
+</div></section>
+<details id="notes"><summary>How the prints were drawn<svg width="22" height="22" aria-hidden="true" stroke="currentColor" stroke-width="2"><path d="M2 11H20"/><path class="fold" d="M11 2V20"/></svg></summary><p>Look for the notch in the right headland. Its shape stays fixed across all three prints. The changing crop, the height of the sun and the length of its reflection make the cove feel different each time.</p><p>Each landscape is drawn in the browser with layered vector shapes. A fine grain over the flat colours gives the surface a paper texture.</p></details>
+</main><footer>Demo portfolio<a href="#top">Back to top</a></footer>
+</body></html>

@@ -1,0 +1,11 @@
+# Only the static site and public configuration belong in this demo.
+*
+!.gitignore
+!index.html
+!vercel.json
+.env*
+.vercel/
+*.pem
+*.key
+*.pfx
+*.log
